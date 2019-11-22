@@ -4,9 +4,9 @@ Here is the development workflow for contributing to Chameleon:
 * Begin work on issue/feature and create pull request into master
 * Pass all PR checks
 * PR author merges their own pull request
-* Locally from the updated master branch, author runs command that bumps version and updates docs/storybook
+* Locally from the updated master branch, author runs `bump-versions` to bump versions accordingly and `build-storybook` and updates docs/storybook
 * Author pushes updated version number and docs/storybook changes directly to master
-* Author publishes to npm, or if a community contributor, pings a Member with publishing rights to do it on their behalf
+* Author publishes to npm with `publish-packages`, or if a community contributor, pings a Member with publishing rights to do it on their behalf
 
 When creating a pull request, please make sure you include a description that describes what you are changing. Before submitting, please use the following checklist:
 
